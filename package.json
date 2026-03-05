@@ -1,0 +1,59 @@
+{
+    "name": "w3ledger-mcp-server",
+    "version": "1.0.0",
+    "description": "W3Ledger MCP Server — AI-powered token balances, gift cards, sponsor cards, and dual-signed purchases via Model Context Protocol. Self-verifying ledger with cryptographic signatures.",
+    "type": "module",
+    "bin": {
+        "w3ledger-mcp-server": "dist/index.js"
+    },
+    "files": [
+        "dist/**/*.js",
+        "LICENSE",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "prepublishOnly": "npm run build",
+        "start": "node dist/index.js",
+        "dev": "tsx src/index.ts",
+        "inspect": "node dist/index.js --list-tools"
+    },
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "w3ledger",
+        "ledger",
+        "gift-card",
+        "sponsor-card",
+        "dual-signing",
+        "self-verifying-chain",
+        "ai-agent",
+        "agentic-commerce",
+        "token-balance",
+        "cryptographic-signature",
+        "evm",
+        "ml-dsa",
+        "passwordless",
+        "rolledge"
+    ],
+    "homepage": "https://w3ship.com",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/baskcart/rolledge.git",
+        "directory": "mcp-server"
+    },
+    "bugs": {
+        "url": "https://github.com/baskcart/rolledge/issues"
+    },
+    "author": "W3Ship Team <hello@w3ship.com>",
+    "license": "MIT",
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.12.1",
+        "zod": "^3.25.0"
+    },
+    "devDependencies": {
+        "typescript": "^5.7.0",
+        "tsx": "^4.19.0",
+        "@types/node": "^22.0.0"
+    }
+}
