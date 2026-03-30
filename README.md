@@ -194,3 +194,8 @@ Purchases automatically earn W3SH cashback based on your tier:
 ## 📄 License
 
 MIT — see [LICENSE](./LICENSE)
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/w3ship-w3ledger-mcp-server).
+
